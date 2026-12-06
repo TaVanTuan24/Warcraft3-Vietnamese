@@ -1,0 +1,23 @@
+{
+  "version_target": "1.31.1.12164",
+  "source_locale": "enUS",
+  "date": "2026-12-06",
+  "status": "preview_verified_partially",
+  "release_v1": "not_verified",
+  "target_install_state": "restored_en_with_original_local_overrides",
+  "toolkit": "dist/warcraft3-vi-preview-toolkit.zip",
+  "milestones": {
+    "environment": "done",
+    "tool_assessment": "done",
+    "candidate_extraction": "419 files extracted",
+    "inventory": "partial",
+    "proof_of_concept": "verified in menus and offline match",
+    "glossary": "seeded",
+    "preview": "656 translated and structurally validated",
+    "drafts": "all 6362 active unique entries checkpointed",
+    "release_qa": "incomplete",
+    "offline_map_lobby": "blocked in this installation"
+  },
+  "next_checkpoint": "Review the 124 remaining candidate files, edit the draft batches, and validate archive layer precedence and the stock map lobby.",
+  "reports": ["reports/coverage.json", "reports/validation.json", "reports/drafts.json"]
+}

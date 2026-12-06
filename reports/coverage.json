@@ -1,0 +1,127 @@
+{
+  "archive_named_entries": 65132,
+  "categories": {
+    "Ability": {
+      "identified": 10007,
+      "intentional_keep_strings": 0,
+      "not-run": 9997,
+      "pending": 9997,
+      "structure-passed": 10,
+      "translated": 10,
+      "translation_pct_of_identified": 0.1,
+      "validation_pct_of_identified": 0.1
+    },
+    "Buff": {
+      "identified": 1354,
+      "intentional_keep_strings": 0,
+      "not-run": 1352,
+      "pending": 1352,
+      "structure-passed": 2,
+      "translated": 2,
+      "translation_pct_of_identified": 0.15,
+      "validation_pct_of_identified": 0.15
+    },
+    "Building": {
+      "identified": 1564,
+      "intentional_keep_strings": 0,
+      "not-run": 1483,
+      "pending": 1483,
+      "structure-passed": 81,
+      "translated": 81,
+      "translation_pct_of_identified": 5.18,
+      "validation_pct_of_identified": 5.18
+    },
+    "Global message": {
+      "identified": 190,
+      "intentional_keep_strings": 0,
+      "not-run": 190,
+      "pending": 190,
+      "translation_pct_of_identified": 0.0,
+      "validation_pct_of_identified": 0.0
+    },
+    "Hero": {
+      "identified": 398,
+      "intentional_keep_strings": 0,
+      "not-run": 364,
+      "pending": 364,
+      "structure-passed": 34,
+      "translated": 34,
+      "translation_pct_of_identified": 8.54,
+      "validation_pct_of_identified": 8.54
+    },
+    "In-game UI": {
+      "identified": 411,
+      "intentional_keep_strings": 0,
+      "not-run": 281,
+      "pending": 281,
+      "structure-passed": 130,
+      "translated": 130,
+      "translation_pct_of_identified": 31.63,
+      "validation_pct_of_identified": 31.63
+    },
+    "Item": {
+      "identified": 3320,
+      "intentional_keep_strings": 0,
+      "not-run": 3312,
+      "pending": 3312,
+      "structure-passed": 8,
+      "translated": 8,
+      "translation_pct_of_identified": 0.24,
+      "validation_pct_of_identified": 0.24
+    },
+    "Neutral object": {
+      "identified": 3114,
+      "intentional_keep_strings": 0,
+      "not-run": 3114,
+      "pending": 3114,
+      "translation_pct_of_identified": 0.0,
+      "validation_pct_of_identified": 0.0
+    },
+    "UI": {
+      "identified": 982,
+      "intentional-keep": 4,
+      "intentional_keep_strings": 4,
+      "not-run": 695,
+      "pending": 691,
+      "structure-passed": 287,
+      "translated": 287,
+      "translation_pct_of_identified": 29.35,
+      "validation_pct_of_identified": 29.35
+    },
+    "Unit": {
+      "identified": 750,
+      "intentional-keep": 8,
+      "intentional_keep_strings": 8,
+      "not-run": 655,
+      "pending": 647,
+      "structure-passed": 95,
+      "translated": 95,
+      "translation_pct_of_identified": 12.8,
+      "validation_pct_of_identified": 12.8
+    },
+    "Upgrade": {
+      "identified": 1391,
+      "intentional_keep_strings": 0,
+      "not-run": 1382,
+      "pending": 1382,
+      "structure-passed": 9,
+      "translated": 9,
+      "translation_pct_of_identified": 0.65,
+      "validation_pct_of_identified": 0.65
+    }
+  },
+  "distinct_category_and_source": 6368,
+  "file_classification": {
+    "excluded": 18,
+    "parsed": 86,
+    "review": 124,
+    "technical": 191
+  },
+  "files_extracted": 419,
+  "identified_strings": 23481,
+  "intentional_keep_strings": 12,
+  "protected_field_assignments": 4222,
+  "status": "PARTIAL_INVENTORY",
+  "translated_strings": 656,
+  "validated_strings": 656
+}

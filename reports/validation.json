@@ -1,0 +1,42 @@
+{
+  "build": "1.31.1.12164",
+  "release_status": "NOT_VERIFIED",
+  "preview": {
+    "translated_and_round_trip_validated": 656,
+    "text_files": 11,
+    "font_files": 1,
+    "font_codepoints_verified": 147,
+    "manifest_sha256_repeated_build": "25e3f4b03ad2c42b2b66638e3e71c85e5bd886e1ee80381a4fa602d57f032af7"
+  },
+  "automated": {
+    "unittest_passed": 12,
+    "unittest_failed": 0,
+    "real_install": "PASS",
+    "real_verify": "PASS",
+    "real_install_retry": "PASS",
+    "real_uninstall_retry": "PASS",
+    "real_language_switch_en_vi": "PASS",
+    "original_install_manifest_files": 2752,
+    "original_install_files_changed_after_rollback": 0,
+    "active_patch_after_rollback": false,
+    "registry_allow_local_files_before": 1,
+    "registry_allow_local_files_after": 1
+  },
+  "in_game": {
+    "main_menu_x64": "PASS",
+    "options_x64": "PASS",
+    "video_preview_1920x1080_and_1280x720": "PASS",
+    "1280x720_auto_rollback": "PASS",
+    "custom_game_stock_lobby": "BLOCKED_EMPTY_MAP_LIST",
+    "stock_echo_isles_direct_start": "PASS",
+    "human_building_unit_hero": "PASS_SAMPLED",
+    "hero_ability_buff": "PASS_SAMPLED",
+    "item_and_upgrade_tooltips": "PASS_SAMPLED",
+    "in_game_hud_and_exit_dialog": "PASS_SAMPLED",
+    "defeat_and_score_screen_flow_poc": "PASS",
+    "save_load_replay_regression": "NOT_VERIFIED",
+    "full_race_neutral_lan_battlenet_matrix": "NOT_VERIFIED",
+    "x86_opengl": "BLACK_WINDOW"
+  },
+  "final_install_state": "EN_RESTORED"
+}

@@ -1,0 +1,1 @@
+fonttools==4.59.2 --hash=sha256:980fd7388e461b19a881d35013fec32c713ffea1fc37aef2f77d11f332dfd7da

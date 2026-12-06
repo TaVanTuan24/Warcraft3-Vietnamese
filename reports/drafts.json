@@ -1,0 +1,21 @@
+{
+  "active_unique_strings": 6362,
+  "draft_rows_by_group": {
+    "Ability": 1774,
+    "Buff": 302,
+    "Building": 253,
+    "Global message": 189,
+    "Hero": 70,
+    "In-game UI": 19,
+    "Item": 1059,
+    "Neutral object": 892,
+    "UI": 669,
+    "Unit": 141,
+    "Upgrade": 425
+  },
+  "status": {
+    "draft": 5622,
+    "reviewed": 569,
+    "token-review": 171
+  }
+}

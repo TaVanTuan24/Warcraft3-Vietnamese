@@ -1,0 +1,57 @@
+{
+  "units/nightelfabilitystrings.txt": {
+    "AEfk/Name": "Loạt Phi Dao",
+    "AEfk/Tip": "Loạt Phi Dao (|cffffcc00F|r) - [|cffffcc00Cấp 1|r]",
+    "AEfk/Tip/1": "Loạt Phi Dao (|cffffcc00F|r) - [|cffffcc00Cấp 2|r]",
+    "AEfk/Tip/2": "Loạt Phi Dao (|cffffcc00F|r) - [|cffffcc00Cấp 3|r]",
+    "AEfk/Ubertip": "Giám Ngục phóng một loạt dao vào kẻ địch xung quanh. Mỗi lưỡi dao gây <AEfk,DataA1> sát thương.",
+    "AEfk/Ubertip/1": "Giám Ngục phóng một loạt dao vào kẻ địch xung quanh. Mỗi lưỡi dao gây <AEfk,DataA2> sát thương.",
+    "AEfk/Ubertip/2": "Giám Ngục phóng một loạt dao vào kẻ địch xung quanh. Mỗi lưỡi dao gây <AEfk,DataA3> sát thương.",
+    "AEfk/Researchtip": "Học Loạt Phi Dao (|cffffcc00F|r) - [|cffffcc00Cấp %d|r]",
+    "AEfk/Researchubertip": "Giám Ngục phóng một loạt dao vào kẻ địch xung quanh. |n|n|cffffcc00Cấp 1|r - <AEfk,DataA1> sát thương mỗi mục tiêu. |n|cffffcc00Cấp 2|r - <AEfk,DataA2> sát thương mỗi mục tiêu. |n|cffffcc00Cấp 3|r - <AEfk,DataA3> sát thương mỗi mục tiêu.",
+    "AEbl/Name": "Dịch Chuyển",
+    "AEbl/Tip": "Dịch Chuyển (|cffffcc00B|r) - [|cffffcc00Cấp 1|r]",
+    "AEbl/Tip/1": "Dịch Chuyển (|cffffcc00B|r) - [|cffffcc00Cấp 2|r]",
+    "AEbl/Tip/2": "Dịch Chuyển (|cffffcc00B|r) - [|cffffcc00Cấp 3|r]",
+    "AEbl/Ubertip": "Giám Ngục dịch chuyển một quãng ngắn để tiếp cận hoặc thoát khỏi giao tranh.",
+    "AEbl/Ubertip/1": "Giám Ngục dịch chuyển một quãng ngắn để tiếp cận hoặc thoát khỏi giao tranh.",
+    "AEbl/Ubertip/2": "Giám Ngục dịch chuyển một quãng ngắn để tiếp cận hoặc thoát khỏi giao tranh.",
+    "AEbl/Researchtip": "Học Dịch Chuyển (|cffffcc00B|r) - [|cffffcc00Cấp %d|r]",
+    "AEbl/Researchubertip": "Giúp Giám Ngục dịch chuyển một quãng ngắn để tiếp cận hoặc thoát khỏi giao tranh. |n|n|cffffcc00Cấp 1|r - Hồi chiêu <AEbl,Cool1> giây, tốn <AEbl,Cost1> năng lượng. |n|cffffcc00Cấp 2|r - Hồi chiêu <AEbl,Cool2> giây, tốn <AEbl,Cost2> năng lượng. |n|cffffcc00Cấp 3|r - Hồi chiêu <AEbl,Cool3> giây, tốn <AEbl,Cost3> năng lượng.",
+    "AEsh/Name": "Ám Kích",
+    "AEsh/Tip": "Ám Kích (|cffffcc00d|r) - [|cffffcc00Cấp 1|r]",
+    "AEsh/Tip/1": "Ám Kích (|cffffcc00d|r) - [|cffffcc00Cấp 2|r]",
+    "AEsh/Tip/2": "Ám Kích (|cffffcc00d|r) - [|cffffcc00Cấp 3|r]",
+    "AEsh/Ubertip": "Ném dao găm tẩm độc vào một kẻ địch, gây ngay <AEsh,DataE1> sát thương, rồi gây <AEsh,DataA1> sát thương mỗi <AEsh,Cast1> giây trong <AEsh,Dur1> giây. Độc làm mục tiêu di chuyển chậm lại trong chốc lát.",
+    "AEsh/Ubertip/1": "Ném dao găm tẩm độc vào một kẻ địch, gây ngay <AEsh,DataE2> sát thương, rồi gây <AEsh,DataA2> sát thương mỗi <AEsh,Cast2> giây trong <AEsh,Dur2> giây. Độc làm mục tiêu di chuyển chậm lại trong chốc lát.",
+    "AEsh/Ubertip/2": "Ném dao găm tẩm độc vào một kẻ địch, gây ngay <AEsh,DataE3> sát thương, rồi gây <AEsh,DataA3> sát thương mỗi <AEsh,Cast3> giây trong <AEsh,Dur3> giây. Độc làm mục tiêu di chuyển chậm lại trong chốc lát.",
+    "AEsh/Researchtip": "Học Ám Kích (|cffffcc00d|r) - [|cffffcc00Cấp %d|r]",
+    "AEsh/Researchubertip": "Ném dao găm tẩm độc, gây sát thương lớn ngay khi trúng đích rồi tiếp tục gây sát thương theo thời gian. Mục tiêu trúng độc di chuyển chậm lại trong chốc lát. |n|n|cffffcc00Cấp 1|r - <AEsh,DataE1> sát thương ban đầu, <AEsh,DataA1> sát thương độc. |n|cffffcc00Cấp 2|r - <AEsh,DataE2> sát thương ban đầu, <AEsh,DataA2> sát thương độc. |n|cffffcc00Cấp 3|r - <AEsh,DataE3> sát thương ban đầu, <AEsh,DataA3> sát thương độc.",
+    "BEsh/Bufftip": "Ám Kích",
+    "BEsh/Buffubertip": "Đơn vị trúng Ám Kích, chịu sát thương theo thời gian và di chuyển chậm hơn.",
+    "BEsi/Bufftip": "Ám Kích",
+    "BEsi/Buffubertip": "Đơn vị trúng Ám Kích, chịu sát thương theo thời gian và di chuyển chậm hơn.",
+    "AEsv/Name": "Báo Thù",
+    "AEsv/Tip": "Báo Thù (|cffffcc00V|r)",
+    "AEsv/Ubertip": "Tạo một hiện thân hùng mạnh, triệu hồi linh hồn bất tử từ xác chết gần đó để tấn công kẻ địch. Khi Hiện Thân Báo Thù chết, các linh hồn biến mất. |nTồn tại <AEsv,Dur1> giây.",
+    "AEsv/Researchtip": "Học Báo Thù (|cffffcc00V|r)",
+    "AEsv/Researchubertip": "Tạo một hiện thân hùng mạnh, triệu hồi linh hồn bất tử từ xác chết gần đó để tấn công kẻ địch. Khi Hiện Thân Báo Thù chết, các linh hồn biến mất. |nTồn tại <AEsv,Dur1> giây.",
+    "BEsv/Bufftip": "Báo Thù",
+    "BEsv/Buffubertip": "Hiện Thân Báo Thù đang thịnh nộ."
+  },
+  "units/campaignunitstrings.txt": {
+    "Ewrd/Name": "Giám Ngục",
+    "Ewrd/Revivetip": "Hồi sinh Giám Ngục (|cffffcc00W|r)",
+    "Ewrd/Awakentip": "Hồi sinh Giám Ngục (|cffffcc00W|r)",
+    "Ewrd/Ubertip": "Tướng mưu trí, giỏi áp sát và thoát giao tranh. Có thể học Dịch Chuyển, Loạt Phi Dao, Ám Kích và Báo Thù. |n|n|cffffcc00Tấn công mục tiêu mặt đất.|r"
+  },
+  "ui/framedef/infopanelstrings.fdf": {
+    "COLON_AGILITY": "Nhanh nhẹn:",
+    "COLON_DAMAGE": "Sát thương:"
+  },
+  "ui/framedef/globalstrings.fdf": {
+    "COLON_ARMOR": "Giáp:",
+    "COLON_LEVEL": "Cấp:",
+    "COLON_LEVEL_FORMAT": "Cấp: |CFFFFFFFF%d|R"
+  }
+}

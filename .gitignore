@@ -1,0 +1,10 @@
+/workspace/
+/tools/CascLib/
+/tools/StormLib/
+/backups/
+/patch/
+/dist/
+/translation_memory/*.sqlite3*
+__pycache__/
+*.pyc
+/screenshots/
